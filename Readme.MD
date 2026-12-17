@@ -263,7 +263,8 @@ Watch CloudWatch alarms fire and a new EC2 instance launch in the Auto Scaling G
 **Note:** Using Cloud Front was part of the original design. Due to service restrictions on my AWS account, CloudFront could not be provisioned, so the portfolio version uses a public media bucket to keep uploaded images accessible.
 
 ---
-
+## Blog
+[https://dhebbydavid.hashnode.dev/from-interview-question-to-production-designing-and-deploying-a-fitness-application-on-aws](https://dhebbydavid.hashnode.dev/from-interview-question-to-production-designing-and-deploying-a-fitness-application-on-aws)
 ## 🎥 Demo
 
 - [Live Demo Link](#) — add when deployed
